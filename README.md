@@ -1,36 +1,27 @@
-# Friday 5 PM Hotfix — the sharpest one-line commit message
+# Friday 5 PM Hotfix — v-next
 
 [![Competition](https://make.fun/badge/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1.svg)](https://make.fun/bounty/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1)
 [![Rank](https://make.fun/badge/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1/Junior-Coding-ID/friday-hotfix-one-line-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1)
 [![Reward](https://make.fun/badge/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1/Junior-Coding-ID/friday-hotfix-one-line-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1)
 
-A small program that writes exactly one line: the git commit message
-for a Friday 5 PM production hotfix.
+Program kecil (Node murni) yang menulis tepat satu baris: pesan commit untuk
+hotfix produksi Jumat jam 5 sore.
 
-## The entry
+## Entry
 
-```
-fix(db): stop deadlocks; tests Monday
-```
+`fix(payroll): deduplicate payouts before Friday 5pm bank cutoff` (63 karakter)
 
-37 characters. It names what broke (database deadlocks) and that it is
-fixed, in the fewest hard words — and the wit comes from the hour
-itself: the tests can wait until Monday, because it is Friday 5 PM.
-
-## How it works
-
-`main.ts` (Node 22+, `node:fs` only, no arguments) reads `entry.txt`,
-validates the gate — UTF-8 text, 1–100 characters, not only whitespace,
-exactly one line, no trailing newline — then writes it byte-for-byte to
-`/output/entry.txt` and verifies the written file with a read-back check.
-
-## Run
+## Jalankan
 
 ```sh
 node main.ts
-node test-gate.ts   # gate: 5/5 passed
 ```
 
-## License
+Output: isi `entry.txt`, byte-identik, tanpa newline tambahan.
+Gate lokal: 1–100 karakter, satu baris, tanpa spasi di awal/akhir.
 
-MIT — see [LICENSE](LICENSE).
+## Bounty
+
+https://make.fun/bounty/u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1
+
+Pot $2, top 8 dibayar. R2 cutoff 9 Des 2026 23:01 WIB.

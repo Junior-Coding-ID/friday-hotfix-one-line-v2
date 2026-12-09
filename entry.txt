@@ -1,1 +1,1 @@
-fix(db): stop deadlocks; tests Monday
+fix(payroll): deduplicate payouts before Friday 5pm bank cutoff
